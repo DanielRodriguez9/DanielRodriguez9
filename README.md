@@ -104,6 +104,25 @@ Python • FastAPI • React • PostgreSQL • FFmpeg • yt-dlp
 
 ---
 
+### 📸 Preview
+
+**Desktop - Landing Page**
+<div align="center">
+  <img src="https://github.com/DanielRodriguez9/compartir-ai/blob/main/screenshots/landing-desktop.png" width="700" alt="Landing page desktop" />
+</div>
+
+**Desktop - Chat**
+<div align="center">
+  <img src="https://github.com/DanielRodriguez9/compartir-ai/blob/main/screenshots/chat-desktop.png" width="700" alt="Chat desktop" />
+</div>
+
+**Móvil - Chat**
+<div align="center">
+  <img src="https://github.com/DanielRodriguez9/compartir-ai/blob/main/screenshots/chat-mobile.png" width="280" alt="Chat móvil" />
+</div>
+
+---
+
 ##  Crypto Milovat Dashboard (Full Stack)
 
 Administration dashboard and online store deployed in production.
@@ -119,7 +138,7 @@ Python • FastAPI • React • Vite • PostgreSQL • Supabase • Render •
 
 ###  Links
 - [Repository] - private
-- [Live Demo](https://cryptomilovat.com/)
+
 
 ###  Preview
 ![Crypto Milovat](https://github.com/DanielRodriguez9/DanielRodriguez9/blob/main/Captura%20de%20pantalla%202026-05-08%20102400.png)
