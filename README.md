@@ -1,4 +1,4 @@
-# 👨‍💻 Daniel Rodríguez
+#  Daniel Rodríguez
 
 ### Backend Developer | Python & FastAPI | Spring Boot | Cybersecurity Enthusiast
 
