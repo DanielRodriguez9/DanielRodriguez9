@@ -83,26 +83,47 @@ Completed the Google Cybersecurity Certificate with focus on:
 
 ##  DR Music Free
 
-Spotify-inspired local music application built with Python + FastAPI + React.
+Desktop music player for Windows with a modern streaming-style interface. An Electron app that starts its own Python + FastAPI backend and keeps the whole library in a local SQLite database. Packaged as a Windows installer.
 
 ###  Features
-- Download music 
-- Local offline playback
-- PostgreSQL music library
-- Modern Spotify-style interface
-- Fast and lightweight architecture
+- Local library with offline playback and cached cover art
+- Playlists, genres, and artist and album pages
+- Automatic mixes based on listening history (daily mix, top tracks, per artist, per genre)
+- Play queue, favorites, listening history, keyboard shortcuts, media keys and system tray
+- Import of local music folders
+- Automatic artist correction (missing artist, swapped artist/title), reviewed before applying
+- Optional YouTube search, streaming and download
 
 ### 🛠️ Stack
-Python • FastAPI • React • PostgreSQL • FFmpeg • yt-dlp
+Electron • React • Vite • Python • FastAPI • SQLAlchemy • SQLite • FFmpeg • yt-dlp • PyInstaller • electron-builder
 
 ###  Links
 - [Repository](https://github.com/DanielRodriguez9/dr-music-free)
 
 
 ###  Preview
-![DR Music Free](https://github.com/DanielRodriguez9/dr-music-free/blob/main/Captura%20de%20pantalla%202026-05-07%20194806.png)
+![DR Music Free](https://raw.githubusercontent.com/DanielRodriguez9/dr-music-free/main/docs/screenshots/inicio-mixes.webp)
 
 ---
+
+##  Compartir AI
+
+English-learning web app: practice conversation with an AI tutor that corrects your grammar, translates and adapts to the personality you choose.
+
+###  Features
+- 6 conversation personalities
+- Grammar correction with explanations
+- English ↔ Spanish translation and text-to-speech pronunciation
+- A1 → B2 learning roadmap
+- Google sign-in and saved chat history
+- Responsive design with dark mode
+
+### 🛠️ Stack
+React • Vite • Tailwind CSS • FastAPI • Groq (Llama 3.3) • Supabase • Vercel • Render
+
+###  Links
+- [Live Demo](https://compartir-ai.vercel.app)
+- [Repository](https://github.com/DanielRodriguez9/compartir-ai)
 
 ### 📸 Preview
 
