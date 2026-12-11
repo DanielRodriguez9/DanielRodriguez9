@@ -162,7 +162,6 @@ Python • FastAPI • React • Vite • PostgreSQL • Supabase • Render •
 
 
 ###  Preview
-![Crypto Milovat](https://github.com/DanielRodriguez9/DanielRodriguez9/blob/main/Captura%20de%20pantalla%202026-05-08%20102400.png)
 
 ###
 ![Crypto Milovat](https://github.com/DanielRodriguez9/DanielRodriguez9/blob/main/Captura%20de%20pantalla%202026-04-01%20152841.png)
